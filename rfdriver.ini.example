@@ -1,0 +1,17 @@
+[RFDriver]
+; Control (JSON text) and TS (binary) use separate ports.
+ControlPort=40772
+TsPort=40773
+BindAddress=127.0.0.1
+LockTimeoutMs=5000
+LogToFile=1
+LogMaxBytes=10485760
+AutoRestartTuner=1
+ReleaseDelayMs=0
+DefaultPriority=0
+RecordingPriority=10
+LnbPower=0
+BoosterPower=0
+
+[Tuners]
+; mock1=tuner-abc

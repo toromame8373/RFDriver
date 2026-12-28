@@ -1,0 +1,6 @@
+/target
+rfdriver.ini
+rfdriver-internal.json
+rfdriver-token.txt
+rfdriver.log
+*.exe
